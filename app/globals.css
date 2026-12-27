@@ -5,7 +5,7 @@
   --color-bg-veil: light-dark(#ffffff, #0b0822);
   --color-fg-base: light-dark(#1d1638, #e9e6ff);
   --color-fg-muted: light-dark(#4b4470, #a5a3c4);
-  --color-fg-dim: light-dark(#67608c, #6b6794);
+  --color-fg-dim: light-dark(#67608c, #8884b2);
 
   --color-neon-cyan: light-dark(#0e7490, #22d3ee);
   --color-neon-magenta: light-dark(#a21caf, #e879f9);
@@ -153,7 +153,9 @@ body {
 .scrolled-blur {
   backdrop-filter: blur(28px) saturate(160%);
   -webkit-backdrop-filter: blur(28px) saturate(160%);
-  background: light-dark(rgba(255, 255, 255, 0.82), rgba(8, 6, 30, 0.55));
+  /* Opaque: card text must not show through the sticky bar (the backdrop blur is
+     not applied in Chrome because the build keeps only -webkit-backdrop-filter). */
+  background: light-dark(#faf8ff, #08061e);
   border-bottom: 1px solid rgba(167, 139, 250, 0.18);
 }
 
