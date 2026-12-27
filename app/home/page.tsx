@@ -29,11 +29,11 @@ export default function ShowcasePage() {
             <div className="space-y-6 rounded-3xl border border-white/10 bg-white/5 p-6">
               <h2 className="text-2xl font-semibold text-white">What this app does</h2>
               <ul className="space-y-3 text-slate-300">
-                <li>â€¢ Showcases 260 project ideas organized by category</li>
-                <li>â€¢ Lets you filter by SaaS, Creative, Utility, Social, and Deep Tech</li>
-                <li>â€¢ Includes a surprise picker with a slot machine animation</li>
-                <li>â€¢ Opens a deep dive modal with prompts, stack ideas, and difficulty</li>
-                <li>â€¢ Is built with Next.js, React, Tailwind CSS, Framer Motion, and Zustand</li>
+                <li>• Showcases 260 project ideas organized by category</li>
+                <li>• Lets you filter by SaaS, Creative, Utility, Social, and Deep Tech</li>
+                <li>• Includes a surprise picker with a slot machine animation</li>
+                <li>• Opens a deep dive modal with prompts, stack ideas, and difficulty</li>
+                <li>• Is built with Next.js, React, Tailwind CSS, Framer Motion, and Zustand</li>
               </ul>
             </div>
 
@@ -95,7 +95,7 @@ export default function ShowcasePage() {
             <div className="mt-6 grid gap-6 sm:grid-cols-2">
               <div className="rounded-3xl border border-white/10 bg-slate-950/80 p-4">
                 <div className="aspect-video rounded-2xl bg-slate-800 flex items-center justify-center text-4xl">
-                  ðŸ 
+                  🏠
                 </div>
                 <h3 className="mt-4 text-lg font-semibold text-white">Home Page</h3>
                 <p className="mt-2 text-sm text-slate-400">
@@ -108,12 +108,12 @@ export default function ShowcasePage() {
                   rel="noopener noreferrer"
                   className="mt-3 inline-block text-sm text-cyan-300 hover:text-white"
                 >
-                  View on live site â†’
+                  View on live site →
                 </a>
               </div>
               <div className="rounded-3xl border border-white/10 bg-slate-950/80 p-4">
                 <div className="aspect-video rounded-2xl bg-slate-800 flex items-center justify-center text-4xl">
-                  ðŸŽ°
+                  🎰
                 </div>
                 <h3 className="mt-4 text-lg font-semibold text-white">Slot Machine Surprise</h3>
                 <p className="mt-2 text-sm text-slate-400">
@@ -126,12 +126,12 @@ export default function ShowcasePage() {
                   rel="noopener noreferrer"
                   className="mt-3 inline-block text-sm text-cyan-300 hover:text-white"
                 >
-                  Try it live â†’
+                  Try it live →
                 </a>
               </div>
               <div className="rounded-3xl border border-white/10 bg-slate-950/80 p-4">
                 <div className="aspect-video rounded-2xl bg-slate-800 flex items-center justify-center text-4xl">
-                  ðŸ”
+                  🔍
                 </div>
                 <h3 className="mt-4 text-lg font-semibold text-white">Deep Dive Modal</h3>
                 <p className="mt-2 text-sm text-slate-400">
@@ -143,12 +143,12 @@ export default function ShowcasePage() {
                   rel="noopener noreferrer"
                   className="mt-3 inline-block text-sm text-cyan-300 hover:text-white"
                 >
-                  Explore projects â†’
+                  Explore projects →
                 </a>
               </div>
               <div className="rounded-3xl border border-white/10 bg-slate-950/80 p-4">
                 <div className="aspect-video rounded-2xl bg-slate-800 flex items-center justify-center text-4xl">
-                  ðŸ“±
+                  📱
                 </div>
                 <h3 className="mt-4 text-lg font-semibold text-white">Responsive Design</h3>
                 <p className="mt-2 text-sm text-slate-400">
@@ -160,7 +160,7 @@ export default function ShowcasePage() {
                   rel="noopener noreferrer"
                   className="mt-3 inline-block text-sm text-cyan-300 hover:text-white"
                 >
-                  See responsive layout â†’
+                  See responsive layout →
                 </a>
               </div>
             </div>
