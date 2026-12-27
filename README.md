@@ -71,3 +71,12 @@ Replace `<username>` with your Docker Hub account or registry namespace.
 ## License
 
 Use, customize, and share the ideas as you like.
+
+## Versions
+
+The row at the top of the page shows the version, when the ideas were last updated, and the next refresh. Change all three in `components/VersionBar.tsx`; the footer reads the version from the same file.
+
+- **Minor (v1.0 → v1.1):** a content refresh, a fix, or a small change.
+- **Major (v1.x → v2.0):** a redesign, or a section added or removed.
+
+The [commit history](https://github.com/btaira/VibeVault260/commits/main/) is the changelog: one commit per version, titled `v1.1: what changed`. The header links to all sites and to this repository, and its Light / Dark / Auto choice is shared by every btaira.github.io page.

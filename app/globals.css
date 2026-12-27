@@ -1,21 +1,23 @@
 @import "tailwindcss";
 
 @theme {
-  --color-bg-base: #050314;
-  --color-bg-veil: #0b0822;
-  --color-fg-base: #e9e6ff;
-  --color-fg-muted: #a5a3c4;
-  --color-fg-dim: #6b6794;
+  --color-bg-base: light-dark(#f7f4ff, #050314);
+  --color-bg-veil: light-dark(#ffffff, #0b0822);
+  --color-fg-base: light-dark(#1d1638, #e9e6ff);
+  --color-fg-muted: light-dark(#4b4470, #a5a3c4);
+  --color-fg-dim: light-dark(#67608c, #6b6794);
 
-  --color-neon-cyan: #22d3ee;
-  --color-neon-magenta: #e879f9;
-  --color-neon-violet: #a78bfa;
-  --color-neon-amber: #fbbf24;
-  --color-neon-emerald: #34d399;
+  --color-neon-cyan: light-dark(#0e7490, #22d3ee);
+  --color-neon-magenta: light-dark(#a21caf, #e879f9);
+  --color-neon-violet: light-dark(#6d28d9, #a78bfa);
+  --color-neon-amber: light-dark(#92400e, #fbbf24);
+  --color-neon-emerald: light-dark(#047857, #34d399);
 
-  --color-glass-base: rgba(20, 18, 50, 0.55);
-  --color-glass-border: rgba(167, 139, 250, 0.22);
-  --color-glass-hi: rgba(255, 255, 255, 0.07);
+  --color-glass-base: light-dark(rgba(255, 255, 255, 0.78), rgba(20, 18, 50, 0.55));
+  --color-glass-border: light-dark(rgba(109, 40, 217, 0.24), rgba(167, 139, 250, 0.22));
+  --color-glass-hi: light-dark(rgba(76, 29, 149, 0.05), rgba(255, 255, 255, 0.07));
+
+  --color-code: light-dark(#f1ecff, #08061e);
 
   --shadow-glow-cyan: 0 0 22px rgba(34, 211, 238, 0.45);
   --shadow-glow-magenta: 0 0 22px rgba(232, 121, 249, 0.45);
@@ -74,7 +76,7 @@ body {
 
 ::selection {
   background: rgba(232, 121, 249, 0.3);
-  color: #fff;
+  color: light-dark(#1d1638, #fff);
 }
 
 .scrollbar-thin::-webkit-scrollbar { width: 6px; height: 6px; }
@@ -143,7 +145,7 @@ body {
 .bento-card:hover {
   transform: perspective(900px) translateZ(20px) rotateX(2deg) rotateY(-2deg);
   box-shadow:
-    0 30px 60px -20px rgba(0, 0, 0, 0.6),
+    0 30px 60px -20px light-dark(rgba(76, 29, 149, 0.28), rgba(0, 0, 0, 0.6)),
     0 0 0 1px rgba(167, 139, 250, 0.35),
     0 0 60px -10px rgba(232, 121, 249, 0.4);
 }
@@ -151,14 +153,14 @@ body {
 .scrolled-blur {
   backdrop-filter: blur(28px) saturate(160%);
   -webkit-backdrop-filter: blur(28px) saturate(160%);
-  background: rgba(8, 6, 30, 0.55);
+  background: light-dark(rgba(255, 255, 255, 0.82), rgba(8, 6, 30, 0.55));
   border-bottom: 1px solid rgba(167, 139, 250, 0.18);
 }
 
 .glow-text {
   text-shadow:
-    0 0 12px rgba(167, 139, 250, 0.65),
-    0 0 24px rgba(232, 121, 249, 0.35);
+    0 0 12px light-dark(rgba(167, 139, 250, 0.28), rgba(167, 139, 250, 0.65)),
+    0 0 24px light-dark(rgba(232, 121, 249, 0.15), rgba(232, 121, 249, 0.35));
 }
 
 .shimmer {
@@ -174,11 +176,11 @@ body {
 
 .gold-leaf {
   background: linear-gradient(135deg,
-    #fde68a 0%,
-    #f59e0b 25%,
-    #fde68a 50%,
-    #f59e0b 75%,
-    #fde68a 100%);
+    light-dark(#92400e, #fde68a) 0%,
+    light-dark(#b45309, #f59e0b) 25%,
+    light-dark(#92400e, #fde68a) 50%,
+    light-dark(#b45309, #f59e0b) 75%,
+    light-dark(#92400e, #fde68a) 100%);
   background-size: 200% 200%;
   animation: shimmer 2.6s linear infinite;
   -webkit-background-clip: text;
@@ -209,7 +211,7 @@ body {
   position: relative;
   isolation: isolate;
   border: 1px solid rgba(167, 139, 250, 0.4);
-  background: rgba(20, 18, 50, 0.7);
+  background: light-dark(rgba(255, 255, 255, 0.8), rgba(20, 18, 50, 0.7));
   transition: all 240ms ease;
 }
 .btn-neon:hover {
@@ -226,3 +228,67 @@ body {
 
 .no-scrollbar::-webkit-scrollbar { display: none; }
 .no-scrollbar { scrollbar-width: none; }
+
+/* Light theme for the stock Tailwind colors used in category headings and on the About pages. */
+:root {
+  --color-cyan-400: light-dark(#0e7490, #22d3ee);
+  --color-fuchsia-400: light-dark(#a21caf, #e879f9);
+  --color-emerald-400: light-dark(#047857, #34d399);
+  --color-amber-400: light-dark(#b45309, #fbbf24);
+  --color-violet-400: light-dark(#6d28d9, #a78bfa);
+}
+.about-page {
+  --color-white: light-dark(#1d1638, #fff);
+  --color-slate-100: light-dark(#1d1638, #f1f5f9);
+  --color-slate-200: light-dark(#2b2350, #e2e8f0);
+  --color-slate-300: light-dark(#4b4470, #cad5e2);
+  --color-slate-400: light-dark(#5d5684, #90a1b9);
+  --color-slate-800: light-dark(#ece6ff, #1d293d);
+  --color-slate-950: light-dark(#ffffff, #020618);
+  --color-cyan-300: light-dark(#0e7490, #53eafd);
+  --color-cyan-500: light-dark(#0e7490, #00b8db);
+}
+.modal-backdrop { background: light-dark(rgba(29, 22, 56, 0.45), rgba(0, 0, 0, 0.7)); }
+.slot-backdrop { background: light-dark(rgba(247, 244, 255, 0.9), rgba(0, 0, 0, 0.8)); }
+[role="dialog"] > .glass { background: light-dark(rgba(255, 255, 255, 0.97), rgba(20, 18, 50, 0.55)); }
+
+:root { color-scheme: light dark; }
+:root[data-theme="light"] { color-scheme: light !important; }
+:root[data-theme="dark"] { color-scheme: dark !important; }
+
+/* Site controls: All sites, GitHub, theme. Same block on every btaira.github.io page. */
+.site-nav, .verbar { --bg: light-dark(#ffffff, #0b0822); --text: var(--color-fg-base); --muted: var(--color-fg-muted); --line: light-dark(#8b80b8, #5a4f96); }
+.site-nav { display: flex; align-items: center; gap: 1.25rem; color: var(--text); font-weight: 600; font-size: .92rem; }
+.site-nav a, .site-theme { display: inline-flex; align-items: center; justify-content: center; gap: .45rem; min-height: 40px; color: inherit; text-decoration: none; white-space: nowrap; }
+.site-nav a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.site-nav svg { width: 18px; height: 18px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.85; stroke-linecap: round; stroke-linejoin: round; }
+.site-theme { position: relative; padding-left: 1.25rem; border-left: 1px solid var(--line); }
+.site-theme select { appearance: none; border: 0; background: transparent; color: inherit; font: inherit; min-height: 40px; padding: 0 1.35rem 0 0; cursor: pointer; }
+.site-theme option { background: var(--bg); color: var(--text); }
+.site-theme svg:last-child { position: absolute; right: 0; width: 14px; pointer-events: none; }
+@media (max-width: 760px) { /* icons only */
+  .site-nav { gap: 0; }
+  .site-nav a span, .site-theme svg:last-child { display: none; }
+  .site-nav a, .site-theme { width: 40px; padding: 0; border: 0; }
+  .site-nav svg { width: 21px; height: 21px; }
+  .site-theme select { position: absolute; inset: 0; width: 100%; padding: 0; font-size: 16px; opacity: 0; }
+  .site-theme:focus-within { outline: 2px solid currentColor; border-radius: 8px; }
+}
+
+/* Version box: version, snapshot, weak spots, next refresh. */
+.verbar {
+  display: flex; flex-wrap: wrap; gap: 2px; min-height: 2.6rem; overflow: hidden;
+  border: 2px solid var(--line); border-radius: 12px; background: var(--line); font-size: .88rem;
+}
+.verbar > span { padding: .45rem .9rem; background: var(--bg); }
+.verbar .vb-ver { background: var(--vb-tag, #E1D6FA); color: #101B45; font-weight: 700; letter-spacing: .03em; }
+.verbar .vb-date { font-weight: 700; }
+.verbar .vb-stale { background: var(--vb-warn, #FFE3A0); color: #101B45; font-weight: 600; }
+.verbar .vb-fresh { flex: 1 1 200px; color: var(--muted); }
+@media (max-width: 1000px) { .verbar > span { flex: 1 1 auto; } }
+.vb-wrap { margin-bottom: 1.5rem; }
+.about-nav { display: flex; justify-content: flex-end; margin-bottom: .75rem; }
+@media (max-width: 760px) { .filter-title { gap: .5rem; } }
+@media (max-width: 360px) { .filter-title { gap: .25rem; } .vault-logo { display: none; } }
+.pill-any { background: light-dark(rgba(109, 40, 217, 0.14), rgba(255, 255, 255, 0.1)); border-color: light-dark(rgba(109, 40, 217, 0.45), rgba(255, 255, 255, 0.2)); }
+.pill-count { background: light-dark(#ffffff, rgba(167, 139, 250, 0.3)); }

@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { CATEGORIES } from "@/lib/types";
 import { PROJECTS } from "@/data/projects";
+import SiteNav from "@/components/SiteNav";
 
 export const metadata: Metadata = {
   title: "Showcase | VibeVault 260",
@@ -11,8 +12,9 @@ export const metadata: Metadata = {
 
 export default function ShowcasePage() {
   return (
-    <main className="relative z-10 min-h-screen">
+    <main className="about-page relative z-10 min-h-screen">
       <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
+        <div className="about-nav"><SiteNav /></div>
         <div className="rounded-[2rem] border border-white/10 bg-slate-950/90 p-10 shadow-2xl shadow-slate-950/20 backdrop-blur-xl">
           <div className="mb-8 space-y-4 text-slate-100">
             <p className="text-sm uppercase tracking-[0.3em] text-cyan-300">VibeVault 260</p>

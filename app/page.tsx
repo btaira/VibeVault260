@@ -13,6 +13,7 @@ import ProjectCard from "@/components/ProjectCard";
 import SurpriseMeButton from "@/components/SurpriseMeButton";
 import SlotMachine from "@/components/SlotMachine";
 import DeepDiveModal from "@/components/DeepDiveModal";
+import VersionBar, { VERSION } from "@/components/VersionBar";
 
 const SLOT_FRAMES = 18;
 
@@ -90,6 +91,7 @@ function HomeContent() {
       />
 
       <section className="mx-auto max-w-7xl px-4 pb-32 pt-6 sm:px-6">
+        <div className="vb-wrap"><VersionBar /></div>
         <AnimatePresence mode="wait">
           {activeCategory !== "all" && (() => {
             const cat = CATEGORIES.find((c) => c.id === activeCategory)!;
@@ -123,6 +125,10 @@ function HomeContent() {
             <p className="text-fg-muted">No ideas match these filters.</p>
           </div>
         )}
+        <p className="mt-10 text-xs text-fg-dim">
+          {VERSION} ·{" "}
+          <a className="underline" href="https://github.com/btaira/VibeVault260/commits/main/">Version history</a>
+        </p>
       </section>
 
       <SurpriseMeButton onClick={handleSurprise} disabled={spinning} />

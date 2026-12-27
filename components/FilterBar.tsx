@@ -5,6 +5,7 @@ import { motion } from "framer-motion";
 import Link from "next/link";
 import { CATEGORIES } from "@/lib/types";
 import type { CategoryId } from "@/lib/types";
+import SiteNav from "@/components/SiteNav";
 
 export type Difficulty = "all" | "Beginner" | "Intermediate" | "Advanced";
 
@@ -39,7 +40,7 @@ export default function FilterBar({ active, onSelect, counts, difficulty, onDiff
           {/* Title row */}
           <div className="mb-3 flex items-center justify-between">
             <div className="flex items-center gap-3">
-              <span className="text-2xl">🎰</span>
+              <span className="vault-logo text-2xl">🎰</span>
               <div>
                 <h1 className="glow-text text-xl font-bold tracking-tight text-fg-base sm:text-2xl">
                   VibeVault <span className="text-neon-magenta">260</span>
@@ -49,7 +50,7 @@ export default function FilterBar({ active, onSelect, counts, difficulty, onDiff
                 </p>
               </div>
             </div>
-            <div className="flex items-center gap-3 text-xs text-fg-dim">
+            <div className="filter-title flex items-center gap-3 text-xs text-fg-dim">
               <span className="hidden sm:inline">
                 {counts[active]} idea{counts[active] !== 1 ? "s" : ""}
               </span>
@@ -59,6 +60,7 @@ export default function FilterBar({ active, onSelect, counts, difficulty, onDiff
               >
                 About
               </Link>
+              <SiteNav />
             </div>
           </div>
 
@@ -73,7 +75,7 @@ export default function FilterBar({ active, onSelect, counts, difficulty, onDiff
                 Advanced: "text-neon-magenta",
               };
               const activeColors: Record<Difficulty, string> = {
-                all: "bg-white/10 text-fg-base border-white/20",
+                all: "pill-any text-fg-base",
                 Beginner: "bg-neon-emerald/15 text-neon-emerald border-neon-emerald/40",
                 Intermediate: "bg-neon-amber/15 text-neon-amber border-neon-amber/40",
                 Advanced: "bg-neon-magenta/15 text-neon-magenta border-neon-magenta/40",
@@ -118,7 +120,7 @@ export default function FilterBar({ active, onSelect, counts, difficulty, onDiff
                   <span
                     className={`
                       rounded-full px-1.5 py-0.5 text-xs
-                      ${isActive ? "bg-neon-violet/30 text-neon-violet" : "bg-white/5 text-fg-dim"}
+                      ${isActive ? "pill-count text-neon-violet" : "bg-white/5 text-fg-dim"}
                     `}
                   >
                     {counts[tab.id]}

@@ -59,7 +59,7 @@ export default function DeepDiveModal({ project, onClose }: Props) {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            className="fixed inset-0 z-50 bg-black/70 backdrop-blur-md"
+            className="fixed inset-0 z-50 modal-backdrop backdrop-blur-md"
             onClick={onClose}
           />
 
@@ -116,7 +116,7 @@ export default function DeepDiveModal({ project, onClose }: Props) {
                     🤖 Build Prompt
                   </h3>
                 </div>
-                <div className="relative rounded-xl bg-[#08061e] border border-glass-border p-4">
+                <div className="relative rounded-xl bg-code border border-glass-border p-4">
                   <p className="text-sm font-mono text-fg-muted leading-relaxed pr-2">
                     {project.prompt}
                   </p>

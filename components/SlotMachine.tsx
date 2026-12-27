@@ -57,7 +57,7 @@ export default function SlotMachine({ sequence, winner, onDone }: Props) {
   const spinning = phase === "spin";
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 backdrop-blur-xl">
+    <div className="fixed inset-0 z-50 flex items-center justify-center slot-backdrop backdrop-blur-xl">
       {/* Slot window */}
       <div className="relative w-full max-w-md mx-4">
         {/* Neon frame */}
