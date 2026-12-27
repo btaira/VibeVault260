@@ -1,5 +1,5 @@
 /* Version box: version, content date, next refresh. Update VERSION on every change. */
-export const VERSION = "v1.0";
+export const VERSION = "v1.1";
 const UPDATED = "November 9, 2026";
 const NEXT = "no fixed date";
 

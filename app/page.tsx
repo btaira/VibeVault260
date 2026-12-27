@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo, useState, useCallback, Suspense } from "react";
-import { useSearchParams, useRouter } from "next/navigation";
+import { useSearchParams } from "next/navigation";
 import { AnimatePresence } from "framer-motion";
 import { PROJECTS } from "@/data/projects";
 import { CATEGORIES } from "@/lib/types";
@@ -19,7 +19,6 @@ const SLOT_FRAMES = 18;
 
 function HomeContent() {
   const { scores, hydrated, recordSurprise } = useVibeStore();
-  const router = useRouter();
   const searchParams = useSearchParams();
   const [activeCategory, setActiveCategory] = useState<CategoryId | "all">("all");
   const [activeDifficulty, setActiveDifficulty] = useState<Difficulty>("all");
@@ -33,13 +32,15 @@ function HomeContent() {
 
   const handleOpenModal = useCallback((project: Project) => {
     setModalProject(project);
-    router.replace(`?project=${project.id}`, { scroll: false });
-  }, [router]);
+    // Native history update (synced with useSearchParams by Next.js): the URL
+    // changes immediately instead of waiting for an RSC round-trip.
+    window.history.replaceState(null, "", `?project=${project.id}`);
+  }, []);
 
   const handleCloseModal = useCallback(() => {
     setModalProject(null);
-    router.replace("/", { scroll: false });
-  }, [router]);
+    window.history.replaceState(null, "", window.location.pathname);
+  }, []);
 
   const filtered = useMemo(
     () =>
